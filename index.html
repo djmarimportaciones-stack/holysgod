@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holy's God | Vestidos con Propósito, Prudencia y Estilo</title>
+    <!-- Tailwind CSS para diseño moderno -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts para tipografía elegante -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Iconos de Lucide para detalles visuales -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #fdfbf7;
+        }
+        .serif-title {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Efecto suave para transición de colores */
+        .color-dot {
+            transition: all 0.2s ease-in-out;
+        }
+        .color-dot.active {
+            transform: scale(1.25);
+            box-shadow: 0 0 0 2px #fff, 0 0 0 4px #b28a5c;
+        }
+    </style>
+</head>
+<body class="text-neutral-800 antialiased min-h-screen flex flex-col">
+
+    <!-- BARRA DE ANUNCIO SUPERIOR -->
+    <div class="bg-[#4a3a2a] text-[#f7eedf] text-xs py-2 px-4 text-center tracking-widest uppercase font-semibold">
+        ✨ Envíos a todo el Perú | Viste con prudencia, gracia y elegancia ✨
+    </div>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-neutral-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Logo -->
+            <div class="flex flex-col items-start">
+                <a href="#" class="serif-title text-2xl sm:text-3xl font-bold tracking-wider text-[#4a3a2a]">HOLY'S GOD</a>
+                <span class="text-[9px] uppercase tracking-[0.25em] text-[#b28a5c] font-bold">Moda Virtuosa y Elegante</span>
+            </div>
+
+            <!-- Enlaces (Opcionales de navegación interna) -->
+            <div class="hidden md:flex space-x-8 text-sm font-medium tracking-wide">
+                <a href="#inicio" class="text-neutral-600 hover:text-[#b28a5c] transition-colors">Inicio</a>
+                <a href="#filosofia" class="text-neutral-600 hover:text-[#b28a5c] transition-colors">Nuestra Filosofía</a>
+                <a href="#catalogo" class="text-neutral-600 hover:text-[#b28a5c] transition-colors">Catálogo</a>
+                <a href="#contacto" class="text-neutral-600 hover:text-[#b28a5c] transition-colors">Contacto</a>
+            </div>
+
+            <!-- Carrito de Compras Icono -->
+            <button onclick="toggleCart()" class="relative p-2.5 rounded-full hover:bg-neutral-50 text-neutral-700 transition-colors">
+                <i data-lucide="shopping-bag" class="w-6 h-6"></i>
+                <span id="cart-count" class="absolute top-1 right-1 bg-[#b28a5c] text-white text-[10px] font-bold rounded-full w-5 h-5 flex items-center justify-center border-2 border-white hidden">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- SECCIÓN HERO / BIENVENIDA -->
+    <section id="inicio" class="relative bg-[#f5ebe0]/60 py-20 lg:py-28 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="text-left space-y-6 max-w-xl">
+                    <span class="inline-block bg-[#b28a5c]/10 text-[#4a3a2a] text-xs font-bold tracking-widest uppercase px-3 py-1 rounded-full border border-[#b28a5c]/20">
+                        Nueva Colección 2026
+                    </span>
+                    <h1 class="serif-title text-4xl sm:text-5xl lg:text-6xl font-bold text-[#4a3a2a] leading-tight">
+                        Gracia, recato <br>& estilo moderno
+                    </h1>
+                    <p class="text-base sm:text-lg text-neutral-600 leading-relaxed">
+                        Inspirada en la mujer virtuosa de hoy. Diseñamos vestidos elegantes y hermosos para mujeres cristianas y para todas aquellas que valoran vestir con prudencia, refinamiento y estilo propio.
+                    </p>
+                    <div class="pt-4 flex flex-col sm:flex-row gap-4">
+                        <a href="#catalogo" class="bg-[#4a3a2a] hover:bg-[#b28a5c] text-white font-medium px-8 py-3.5 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 text-center">
+                            Explorar Colección
+                        </a>
+                        <a href="https://wa.me/51935703234?text=Hola!%20Me%20gustaría%20más%20información%20sobre%20sus%20vestidos" target="_blank" class="flex items-center justify-center gap-2 border border-neutral-300 bg-white hover:bg-neutral-50 text-[#4a3a2a] font-medium px-8 py-3.5 rounded-lg transition-colors text-center">
+                            <i data-lucide="message-circle" class="w-5 h-5 text-emerald-600 fill-emerald-600"></i> Consultas Rápidas
+                        </a>
+                    </div>
+                </div>
+                <!-- Mini Collage visual o Banner -->
+                <div class="relative flex justify-center">
+                    <div class="relative w-full max-w-md h-[450px] bg-white rounded-2xl p-4 shadow-xl border border-neutral-100/50 flex flex-col justify-between overflow-hidden">
+                        <img src="WhatsApp Image 2026-07-02 at 10.58.26 AM.jpeg" alt="Vestido Abigail Rosa" class="w-full h-[82%] object-cover rounded-xl" onerror="this.src='https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&q=80&w=600'">
+                        <div class="flex justify-between items-center mt-3">
+                            <div>
+                                <h4 class="font-bold text-[#4a3a2a]">Vestido Abigail Pastel</h4>
+                                <p class="text-xs text-neutral-500">Prudencia con estilo contemporáneo</p>
+                            </div>
+                            <span class="text-sm font-bold text-[#b28a5c]">S/. 149.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Fondo Decorativo -->
+        <div class="absolute right-0 bottom-0 top-0 w-1/3 bg-[#f2e5d9] rounded-l-[100px] z-0 hidden lg:block opacity-40"></div>
+    </section>
+
+    <!-- NUESTRA FILOSOFÍA -->
+    <section id="filosofia" class="py-16 bg-white border-y border-neutral-100">
+        <div class="max-w-4xl mx-auto px-4 text-center space-y-6">
+            <i data-lucide="heart" class="w-8 h-8 mx-auto text-[#b28a5c]"></i>
+            <h2 class="serif-title text-3xl font-bold text-[#4a3a2a]">La Belleza de la Prudencia</h2>
+            <p class="text-lg text-neutral-600 leading-relaxed italic">
+                "Fuerza y honor son su vestidura; y se ríe de lo por venir." <br>
+                <span class="text-sm font-semibold text-[#b28a5c] block mt-2">— Proverbios 31:25</span>
+            </p>
+            <div class="max-w-2xl mx-auto pt-4 text-neutral-500 text-sm sm:text-base">
+                Creemos firmemente que la elegancia y la discreción van de la mano. Cada uno de nuestros modelos está pensado para realzar tu belleza de forma sobria, cómoda y moderna, cumpliendo con los estándares de recato sin perder la tendencia y sofisticación actual.
+            </div>
+        </div>
+    </section>
+
+    <!-- CATÁLOGO DE PRODUCTOS -->
+    <section id="catalogo" class="py-20 bg-[#fdfbf7]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <span class="text-[#b28a5c] text-sm font-bold tracking-widest uppercase">Colección Exclusiva</span>
+                <h2 class="serif-title text-3xl sm:text-4xl font-bold text-[#4a3a2a]">Nuestros 4 Diseños Únicos</h2>
+                <p class="text-neutral-500">Cada modelo es confeccionado con telas de la más alta calidad y está disponible en 4 hermosas tonalidades.</p>
+            </div>
+
+            <!-- Grilla de Vestidos -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- MODELO 1 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-neutral-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col h-full product-card" data-id="1" data-name="Vestido Gala Cobrizo" data-price="159.00" data-img="WhatsApp Image 2026-07-02 at 10.58.27 AM.jpeg">
+                    <div class="relative h-[420px] bg-neutral-100 group overflow-hidden">
+                        <img src="WhatsApp Image 2026-07-02 at 10.58.27 AM.jpeg" alt="Vestido Gala Cobrizo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&q=80&w=600'">
+                        <span class="absolute top-4 left-4 bg-[#b28a5c] text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Satinado Premium</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow space-y-4">
+                        <div>
+                            <h3 class="serif-title text-xl font-bold text-[#4a3a2a]">Vestido Gala Cobrizo</h3>
+                            <p class="text-xs text-neutral-400 mt-1">Satinado con falda escalonada y mangas recogidas</p>
+                        </div>
+                        
+                        <!-- Colores disponibles -->
+                        <div>
+                            <span class="text-xs font-semibold text-neutral-500 block mb-2">Color seleccionado: <strong class="text-neutral-700 font-bold" id="color-name-1">Cobrizo Satinado</strong></span>
+                            <div class="flex space-x-2.5">
+                                <button onclick="selectColor(1, 'Cobrizo Satinado', '#b85d3b')" class="color-dot w-6 h-6 rounded-full border border-neutral-300 active" style="background-color: #b85d3b;"></button>
+                                <button onclick="selectColor(1, 'Lila Suave', '#c7b2cc')" class="color-dot w-6 h-6 rounded-full border border-neutral-300" style="background-color: #c7b2cc;"></button>
+                                <button onclick="selectColor(1, 'Negro Elegante', '#1a1a1a')" class="color-dot w-6 h-6 rounded-full border border-neutral-300" style="background-color: #1a1a1a;"></button>
+                                <button onclick="selectColor(1, 'Verde Esmeralda', '#1b4d3e')" class="color-dot w-6 h-6 rounded-full border border-neutral-300" style="background-color: #1b4d3e;"></button>
+                            </div>
+                        </div>
+
+                        <!-- Talla -->
+                        <div>
+                            <span class="text-xs font-semibold text-neutral-500 block mb-2">Talla disponible:</span>
+                            <div class="flex space-x-2">
+                                <select id="size-1" class="bg-neutral-50 border border-neutral-200 rounded text-sm px-3 py-1.5 w-full text-neutral-700 outline-none focus:border-[#b28a5c]">
+                                    <option value="S">S (Pequeño)</option>
+                                    <option value="M" selected>M (Mediano)</option>
+                                    <option value="L">L (Grande)</option>
+                                    <option value="XL">XL (Extra Grande)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 mt-auto border-t border-neutral-50 flex items-center justify-between">
+                            <span class="text-lg font-bold text-[#b28a5c]">S/. 159.00</span>
+                            <button onclick="addToCart(1)" class="bg-[#4a3a2a] hover:bg-[#b28a5c] text-white text-xs font-semibold px-4 py-2 rounded-lg flex items-center gap-2 transition-colors">
+                                <i data-lucide="plus" class="w-4 h-4"></i> Agregar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MODELO 2 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-neutral-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col h-full product-card" data-id="2" data-name="Vestido Noemí Clásico" data-price="139.00" data-img="WhatsApp Image 2026-07-02 at 10.58.26 AM (1).jpeg">
+                    <div class="relative h-[420px] bg-neutral-100 group overflow-hidden">
+                        <img src="WhatsApp Image 2026-07-02 at 10.58.26 AM (1).jpeg" alt="Vestido Noemí Clásico" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&q=80&w=600'">
+                        <span class="absolute top-4 left-4 bg-[#b28a5c] text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Clásico Esencial</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow space-y-4">
+                        <div>
+                            <h3 class="serif-title text-xl font-bold text-[#4a3a2a]">Vestido Noemí Clásico</h3>
+                            <p class="text-xs text-neutral-400 mt-1">Midi sobrio con cuello mandarín, botones y manga corta</p>
+                        </div>
+                        
+                        <!-- Colores disponibles -->
+                        <div>
+                            <span class="text-xs font-semibold text-neutral-500 block mb-2">Color seleccionado: <strong class="text-neutral-700 font-bold" id="color-name-2">Negro Clásico</strong></span>
+                            <div class="flex space-x-2.5">
+                                <button onclick="selectColor(2, 'Negro Clásico', '#1a1a1a')" class="color-dot w-6 h-6 rounded-full border border-neutral-300 active" style="background-color: #1a1a1a;"></button>
+                                <button onclick="selectColor(2, 'Vino Tinto', '#58111a')" class="color-dot w-6 h-6 rounded-full border border-neutral-300" style="background-color: #58111a;"></button>
+                                <button onclick="selectColor(2, 'Azul Marino', '#0f1e36')" class="color-dot w-6 h-6 rounded-full border border-neutral-300" style="background-color: #0f1e36;"></button>
+                                <button onclick="selectColor(2, 'Beige Arena', '#d4c5b9')" class="color-dot w-6 h-6 rounded-full border border-neutral-300" style="background-color: #d4c5b9;"></button>
+                            </div>
+                        </div>
+
+                        <!-- Talla -->
+                        <div>
+                            <span class="text-xs font-semibold text-neutral-500 block mb-2">Talla disponible:</span>
+                            <div class="flex space-x-2">
+                                <select id="size-2" class="bg-neutral-50 border border-neutral-200 rounded text-sm px-3 py-1.5 w-full text-neutral-700 outline-none focus:border-[#b28a5c]">
+                                    <option value="S">S (Pequeño)</option>
+                                    <option value="M" selected>M (Mediano)</option>
+                                    <option value="L">L (Grande)</option>
+                                    <option value="XL">XL (Extra Grande)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 mt-auto border-t border-neutral-50 flex items-center justify-between">
+                            <span class="text-lg font-bold text-[#b28a5c]">S/. 139.00</span>
+                            <button onclick="addToCart(2)" class="bg-[#4a3a2a] hover:bg-[#b28a5c] text-white text-xs font-semibold px-4 py-2 rounded-lg flex items-center gap-2 transition-colors">
+                                <i data-lucide="plus" class="w-4 h-4"></i> Agregar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MODELO 3 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-neutral-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col h-full product-card" data-id="3" data-name="Vestido Abigail Pastel" data-price="149.00" data-img="WhatsApp Image 2026-07-02 at 10.58.26 AM.jpeg">
+                    <div class="relative h-[420px] bg-neutral-100 group overflow-hidden">
+                        <img src="WhatsApp Image 2026-07-02 at 10.58.26 AM.jpeg" alt="Vestido Abigail Pastel" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&q=80&w=600'">
+                        <span class="absolute top-4 left-4 bg-[#b28a5c] text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Diseño Exclusivo</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow space-y-4">
+                        <div>
+                            <h3 class="serif-title text-xl font-bold text-[#4a3a2a]">Vestido Abigail Pastel</h3>
+                            <p class="text-xs text-neutral-400 mt-1">Cuello cuadrado con falda asimétrica drapeada y volantes</p>
+                        </div>
+                        
+                        <!-- Colores disponibles -->
+                        <div>
+                            <span class="text-xs font-semibold text-neutral-500 block mb-2">Color seleccionado: <strong class="text-neutral-700 font-bold" id="color-name-3">Rosa Pastel</strong></span>
+                            <div class="flex space-x-2.5">
+                                <button onclick="selectColor(3, 'Rosa Pastel', '#f3b9c4')" class="color-dot w-6 h-6 rounded-full border border-neutral-300 active" style="background-color: #f3b9c4;"></button>
+                                <button onclick="selectColor(3, 'Celeste Cielo', '#aed8f2')" class="color-dot w-6 h-6 rounded-full border border-neutral-300" style="background-color: #aed8f2;"></button>
+                                <button onclick="selectColor(3, 'Crema Marfil', '#f3eed9')" class="color-dot w-6 h-6 rounded-full border border-neutral-300" style="background-color: #f3eed9;"></button>
+                                <button onclick="selectColor(3, 'Verde Salvia', '#b2bea5')" class="color-dot w-6 h-6 rounded-full border border-neutral-300" style="background-color: #b2bea5;"></button>
+                            </div>
+                        </div>
+
+                        <!-- Talla -->
+                        <div>
+                            <span class="text-xs font-semibold text-neutral-500 block mb-2">Talla disponible:</span>
+                            <div class="flex space-x-2">
+                                <select id="size-3" class="bg-neutral-50 border border-neutral-200 rounded text-sm px-3 py-1.5 w-full text-neutral-700 outline-none focus:border-[#b28a5c]">
+                                    <option value="S">S (Pequeño)</option>
+                                    <option value="M" selected>M (Mediano)</option>
+                                    <option value="L">L (Grande)</option>
+                                    <option value="XL">XL (Extra Grande)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 mt-auto border-t border-neutral-50 flex items-center justify-between">
+                            <span class="text-lg font-bold text-[#b28a5c]">S/. 149.00</span>
+                            <button onclick="addToCart(3)" class="bg-[#4a3a2a] hover:bg-[#b28a5c] text-white text-xs font-semibold px-4 py-2 rounded-lg flex items-center gap-2 transition-colors">
+                                <i data-lucide="plus" class="w-4 h-4"></i> Agregar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MODELO 4 -->
+                <div class="bg-white rounded-xl overflow-hidden border border-neutral-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col h-full product-card" data-id="4" data-name="Vestido Ester Volantes" data-price="169.00" data-img="WhatsApp Image 2026-07-02 at 10.58.25 AM.jpeg">
+                    <div class="relative h-[420px] bg-neutral-100 group overflow-hidden">
+                        <img src="WhatsApp Image 2026-07-02 at 10.58.25 AM.jpeg" alt="Vestido Ester Volantes" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&q=80&w=600'">
+                        <span class="absolute top-4 left-4 bg-[#b28a5c] text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Sofisticado</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow space-y-4">
+                        <div>
+                            <h3 class="serif-title text-xl font-bold text-[#4a3a2a]">Vestido Ester Volantes</h3>
+                            <p class="text-xs text-neutral-400 mt-1">Cuerpo nido de abeja con múltiples volantes elegantes en caída</p>
+                        </div>
+                        
+                        <!-- Colores disponibles -->
+                        <div>
+                            <span class="text-xs font-semibold text-neutral-500 block mb-2">Color seleccionado: <strong class="text-neutral-700 font-bold" id="color-name-4">Magenta / Guinda</strong></span>
+                            <div class="flex space-x-2.5">
+                                <button onclick="selectColor(4, 'Magenta', '#80134b')" class="color-dot w-6 h-6 rounded-full border border-neutral-300 active" style="background-color: #80134b;"></button>
+                                <button onclick="selectColor(4, 'Palo Rosa', '#e5a5b5')" class="color-dot w-6 h-6 rounded-full border border-neutral-300" style="background-color: #e5a5b5;"></button>
+                                <button onclick="selectColor(4, 'Azul Noche', '#121b2d')" class="color-dot w-6 h-6 rounded-full border border-neutral-300" style="background-color: #121b2d;"></button>
+                                <button onclick="selectColor(4, 'Negro Profundo', '#1a1a1a')" class="color-dot w-6 h-6 rounded-full border border-neutral-300" style="background-color: #1a1a1a;"></button>
+                            </div>
+                        </div>
+
+                        <!-- Talla -->
+                        <div>
+                            <span class="text-xs font-semibold text-neutral-500 block mb-2">Talla disponible:</span>
+                            <div class="flex space-x-2">
+                                <select id="size-4" class="bg-neutral-50 border border-neutral-200 rounded text-sm px-3 py-1.5 w-full text-neutral-700 outline-none focus:border-[#b28a5c]">
+                                    <option value="S">S (Pequeño)</option>
+                                    <option value="M" selected>M (Mediano)</option>
+                                    <option value="L">L (Grande)</option>
+                                    <option value="XL">XL (Extra Grande)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 mt-auto border-t border-neutral-50 flex items-center justify-between">
+                            <span class="text-lg font-bold text-[#b28a5c]">S/. 169.00</span>
+                            <button onclick="addToCart(4)" class="bg-[#4a3a2a] hover:bg-[#b28a5c] text-white text-xs font-semibold px-4 py-2 rounded-lg flex items-center gap-2 transition-colors">
+                                <i data-lucide="plus" class="w-4 h-4"></i> Agregar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BANNER DE GARANTÍA Y COMPRA SEGURA -->
+    <section class="bg-[#f5ebe0] py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="flex flex-col items-center space-y-3">
+                    <div class="p-3 bg-white rounded-full text-[#4a3a2a] shadow-sm">
+                        <i data-lucide="truck" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-bold text-[#4a3a2a]">Envíos a Todo el Perú</h3>
+                    <p class="text-xs text-neutral-600 max-w-xs mx-auto">Enviamos de manera rápida y segura por Olva Courier, Shalom o la agencia de tu preferencia.</p>
+                </div>
+                <div class="flex flex-col items-center space-y-3">
+                    <div class="p-3 bg-white rounded-full text-[#4a3a2a] shadow-sm">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-bold text-[#4a3a2a]">Calidad Garantizada</h3>
+                    <p class="text-xs text-neutral-600 max-w-xs mx-auto">Cada vestido pasa por un minucioso control de calidad antes de salir a despacho.</p>
+                </div>
+                <div class="flex flex-col items-center space-y-3">
+                    <div class="p-3 bg-white rounded-full text-[#4a3a2a] shadow-sm">
+                        <i data-lucide="message-circle" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-bold text-[#4a3a2a]">Atención Personalizada</h3>
+                    <p class="text-xs text-neutral-600 max-w-xs mx-auto">Te asesoramos con las tallas y colores vía WhatsApp para asegurar que te quede perfecto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE CONTACTO -->
+    <section id="contacto" class="py-16 bg-white border-t border-neutral-100">
+        <div class="max-w-4xl mx-auto px-4 text-center space-y-8">
+            <h2 class="serif-title text-3xl font-bold text-[#4a3a2a]">¿Tienes alguna duda o consulta?</h2>
+            <p class="text-neutral-500 max-w-lg mx-auto">Estamos listos para ayudarte. Haz clic en el botón de abajo para conversar con nosotros directamente en WhatsApp.</p>
+            <div>
+                <a href="https://wa.me/51935703234?text=Hola%20Holy's%20God!%20Deseo%20hacer%20una%20consulta%20sobre%20sus%20modelos%20de%20vestidos" target="_blank" class="inline-flex items-center gap-3 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300">
+                    <i data-lucide="message-circle" class="w-6 h-6 fill-white"></i> Conversar por WhatsApp (935703234)
+                </a>
+            </div>
+            <div class="text-xs text-neutral-400">
+                Atención preferencial de Lunes a Sábado de 9:00 AM a 8:00 PM.
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#1f1712] text-neutral-400 py-12 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="space-y-4">
+                <span class="serif-title text-2xl font-bold tracking-widest text-[#f5ebe0] block">HOLY'S GOD</span>
+                <p class="text-xs leading-relaxed max-w-xs text-neutral-400">
+                    Nuestra misión es empoderar a las mujeres a través de prendas que reflejen su gracia interior y respeto, conservando siempre un estilo actual y pulcro.
+                </p>
+            </div>
+            <div class="space-y-4">
+                <h4 class="text-sm font-semibold uppercase tracking-wider text-[#b28a5c]">Navegación</h4>
+                <ul class="space-y-2 text-xs">
+                    <li><a href="#inicio" class="hover:text-white transition-colors">Inicio</a></li>
+                    <li><a href="#filosofia" class="hover:text-white transition-colors">Nuestra Filosofía</a></li>
+                    <li><a href="#catalogo" class="hover:text-white transition-colors">Catálogo</a></li>
+                    <li><a href="#contacto" class="hover:text-white transition-colors">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="space-y-4">
+                <h4 class="text-sm font-semibold uppercase tracking-wider text-[#b28a5c]">Contacto en Perú</h4>
+                <p class="text-xs">📍 Lima, Perú - Despachos a nivel nacional</p>
+                <p class="text-xs">📞 +51 935 703 234</p>
+                <p class="text-xs">✉️ hola@holysgod.com</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-neutral-800 mt-8 pt-6 text-center text-[11px] text-neutral-500">
+            &copy; 2026 Holy's God. Vestidos Elegantes y Modestos. Diseñado con propósito.
+        </div>
+    </footer>
+
+    <!-- SIDEBAR DE CARRITO DE COMPRAS -->
+    <div id="cart-sidebar" class="fixed inset-0 z-50 overflow-hidden pointer-events-none hidden" aria-labelledby="slide-over-title" role="dialog" aria-modal="true">
+        <div class="absolute inset-0 overflow-hidden">
+            <!-- Fondo oscuro con clic para cerrar -->
+            <div onclick="toggleCart()" class="absolute inset-0 bg-neutral-900/60 backdrop-blur-xs transition-opacity pointer-events-auto"></div>
+
+            <div class="pointer-events-none fixed inset-y-0 right-0 flex max-w-full pl-10">
+                <div class="pointer-events-auto w-screen max-w-md bg-white shadow-2xl flex flex-col h-full">
+                    
+                    <!-- Cabecera del Carrito -->
+                    <div class="px-6 py-6 border-b border-neutral-100 flex items-center justify-between">
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="shopping-bag" class="w-5 h-5 text-[#4a3a2a]"></i>
+                            <h2 class="text-lg font-bold text-[#4a3a2a]" id="slide-over-title">Tu Bolsa de Compras</h2>
+                        </div>
+                        <button onclick="toggleCart()" class="text-neutral-500 hover:text-neutral-800 p-1">
+                            <i data-lucide="x" class="w-6 h-6"></i>
+                        </button>
+                    </div>
+
+                    <!-- Lista de Productos en el Carrito -->
+                    <div class="flex-1 overflow-y-auto px-6 py-4 space-y-4" id="cart-items">
+                        <!-- El script renderizará los elementos aquí -->
+                        <div class="text-center py-12 text-neutral-400 flex flex-col items-center justify-center space-y-3">
+                            <i data-lucide="shopping-cart" class="w-12 h-12 stroke-1"></i>
+                            <p class="text-sm font-medium">Tu bolsa está vacía actualmente.</p>
+                            <button onclick="toggleCart()" class="text-xs font-bold text-[#b28a5c] underline hover:text-[#4a3a2a]">Explorar catálogo</button>
+                        </div>
+                    </div>
+
+                    <!-- Resumen y Acción -->
+                    <div class="border-t border-neutral-100 px-6 py-6 bg-neutral-50 space-y-4">
+                        <div class="flex justify-between text-base font-medium text-neutral-900">
+                            <p>Subtotal sugerido</p>
+                            <p id="cart-total" class="font-bold text-lg text-[#b28a5c]">S/. 0.00</p>
+                        </div>
+                        <p class="text-xs text-neutral-400">Los envíos se coordinan directamente en el chat.</p>
+                        <div class="pt-2">
+                            <button onclick="checkoutWhatsApp()" class="w-full flex items-center justify-center gap-3 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-3.5 px-6 rounded-xl shadow-md hover:shadow-lg transition-all duration-300">
+                                <i data-lucide="message-circle" class="w-5 h-5 fill-white"></i> Confirmar pedido por WhatsApp
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCRIPTS DE INTERACCIÓN -->
+    <script>
+        // Inicializar los iconos de Lucide
+        lucide.createIcons();
+
+        // Estado del Carrito
+        let cart = [];
+
+        // Colores seleccionados por producto (ID de producto -> Nombre de Color)
+        const selectedColors = {
+            1: 'Cobrizo Satinado',
+            2: 'Negro Clásico',
+            3: 'Rosa Pastel',
+            4: 'Magenta'
+        };
+
+        // Función para cambiar de color de forma interactiva en la tarjeta del producto
+        function selectColor(productId, colorName, hexColor) {
+            // Actualizar la variable de estado del color
+            selectedColors[productId] = colorName;
+            
+            // Actualizar el texto del color seleccionado
+            document.getElementById(`color-name-${productId}`).innerText = colorName;
+
+            // Manejar clase activa visualmente en los círculos de colores
+            const card = document.querySelector(`.product-card[data-id="${productId}"]`);
+            const dots = card.querySelectorAll('.color-dot');
+            dots.forEach(dot => {
+                // Convertir background color a hex para comparar (simple comparación de estilos)
+                dot.classList.remove('active');
+            });
+
+            // Encontrar el dot clicado y agregarle la clase active
+            event.target.classList.add('active');
+        }
+
+        // Toggle Carrito Sidebar
+        function toggleCart() {
+            const sidebar = document.getElementById('cart-sidebar');
+            sidebar.classList.toggle('hidden');
+        }
+
+        // Agregar al carrito
+        function addToCart(productId) {
+            const card = document.querySelector(`.product-card[data-id="${productId}"]`);
+            const name = card.getAttribute('data-name');
+            const price = parseFloat(card.getAttribute('data-price'));
+            const img = card.getAttribute('data-img');
+            
+            const color = selectedColors[productId];
+            const size = document.getElementById(`size-${productId}`).value;
+
+            // Crear identificador único basado en modelo, talla y color
+            const itemKey = `${productId}-${color}-${size}`;
+
+            // Buscar si ya existe en el carrito
+            const existingItem = cart.find(item => item.key === itemKey);
+
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({
+                    key: itemKey,
+                    id: productId,
+                    name: name,
+                    price: price,
+                    color: color,
+                    size: size,
+                    img: img,
+                    quantity: 1
+                });
+            }
+
+            updateCartUI();
+            
+            // Abrir automáticamente el carrito para dar feedback visual
+            toggleCart();
+        }
+
+        // Remover un artículo del carrito
+        function removeFromCart(itemKey) {
+            cart = cart.filter(item => item.key !== itemKey);
+            updateCartUI();
+        }
+
+        // Cambiar cantidad en el carrito
+        function updateQuantity(itemKey, amount) {
+            const item = cart.find(item => item.key === itemKey);
+            if (item) {
+                item.quantity += amount;
+                if (item.quantity <= 0) {
+                    removeFromCart(itemKey);
+                } else {
+                    updateCartUI();
+                }
+            }
+        }
+
+        // Actualizar UI del Carrito
+        function updateCartUI() {
+            const cartItemsContainer = document.getElementById('cart-items');
+            const cartCount = document.getElementById('cart-count');
+            const cartTotal = document.getElementById('cart-total');
+
+            // Total artículos
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            
+            if (totalItems > 0) {
+                cartCount.innerText = totalItems;
+                cartCount.classList.remove('hidden');
+            } else {
+                cartCount.classList.add('hidden');
+            }
+
+            // Renderizar items
+            if (cart.length === 0) {
+                cartItemsContainer.innerHTML = `
+                    <div class="text-center py-12 text-neutral-400 flex flex-col items-center justify-center space-y-3">
+                        <i data-lucide="shopping-cart" class="w-12 h-12 stroke-1"></i>
+                        <p class="text-sm font-medium">Tu bolsa está vacía actualmente.</p>
+                        <button onclick="toggleCart()" class="text-xs font-bold text-[#b28a5c] underline hover:text-[#4a3a2a]">Explorar catálogo</button>
+                    </div>
+                `;
+            } else {
+                let html = '<div class="space-y-4">';
+                let totalCost = 0;
+
+                cart.forEach(item => {
+                    const itemTotal = item.price * item.quantity;
+                    totalCost += itemTotal;
+
+                    // Fallback de imagen elegante
+                    const imgTag = `<img src="${item.img}" class="w-16 h-20 object-cover rounded" onerror="this.src='https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&q=80&w=200'">`;
+
+                    html += `
+                        <div class="flex items-center gap-4 py-3 border-b border-neutral-100">
+                            ${imgTag}
+                            <div class="flex-1 min-w-0">
+                                <h4 class="font-bold text-sm text-[#4a3a2a] truncate">${item.name}</h4>
+                                <p class="text-xs text-neutral-500">Color: ${item.color} | Talla: ${item.size}</p>
+                                <span class="text-xs font-semibold text-[#b28a5c]">S/. ${item.price.toFixed(2)}</span>
+                            </div>
+                            <div class="flex flex-col items-end gap-2">
+                                <button onclick="removeFromCart('${item.key}')" class="text-neutral-400 hover:text-red-500">
+                                    <i data-lucide="trash-2" class="w-4 h-4"></i>
+                                </button>
+                                <div class="flex items-center border border-neutral-200 rounded-md bg-white">
+                                    <button onclick="updateQuantity('${item.key}', -1)" class="px-2 py-0.5 text-neutral-600 hover:bg-neutral-100 text-xs font-bold">-</button>
+                                    <span class="px-2 text-xs font-semibold text-neutral-800">${item.quantity}</span>
+                                    <button onclick="updateQuantity('${item.key}', 1)" class="px-2 py-0.5 text-neutral-600 hover:bg-neutral-100 text-xs font-bold">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                });
+
+                html += '</div>';
+                cartItemsContainer.innerHTML = html;
+                cartTotal.innerText = `S/. ${totalCost.toFixed(2)}`;
+            }
+
+            // Volver a crear los iconos que agregamos dinámicamente
+            lucide.createIcons();
+        }
+
+        // Checkout por WhatsApp
+        function checkoutWhatsApp() {
+            if (cart.length === 0) {
+                alert("Tu carrito está vacío. Agrega algunos vestidos hermosos antes de pedir.");
+                return;
+            }
+
+            let message = "¡Hola Holy's God! ✨ Me encantaría hacer un pedido desde su tienda online. Aquí están los detalles:\n\n";
+            let totalCost = 0;
+
+            cart.forEach((item, index) => {
+                const sub = item.price * item.quantity;
+                totalCost += sub;
+                message += `${index + 1}. *${item.name}*\n   - Color: ${item.color}\n   - Talla: ${item.size}\n   - Cantidad: ${item.quantity}\n   - Subtotal: S/. ${sub.toFixed(2)}\n\n`;
+            });
+
+            message += `*Total sugerido:* S/. ${totalCost.toFixed(2)}\n\n`;
+            message += "Por favor, confírmenme la disponibilidad para proceder con el pago y envío. ¡Muchas gracias! 🌸";
+
+            const encodedMessage = encodeURIComponent(message);
+            const phoneNumber = "51935703234"; // Formato correcto para Perú
+            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+
+            // Abrir en una nueva ventana
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
